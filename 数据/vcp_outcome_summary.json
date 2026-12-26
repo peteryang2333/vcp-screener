@@ -1,11 +1,11 @@
 {
   "schema": "vcp_outcomes/v1",
-  "generated_at_utc": "2026-12-25T07:09:46.641464+00:00",
+  "generated_at_utc": "2026-12-26T07:04:02.262122+00:00",
   "cache_last_bar": "2026-12-24",
   "signal_date_basis": "历史 vcp_US_*.txt 用文件名运行日；2026-11-14 起 最新_US.txt 用价缓存数据日",
-  "total_signals": 6193,
+  "total_signals": 6344,
   "complete": 4871,
-  "pending": 1322,
+  "pending": 1473,
   "rolling_60d": {
     "label": "rolling_60d",
     "n": 704,
