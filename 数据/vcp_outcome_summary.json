@@ -1,98 +1,98 @@
 {
   "schema": "vcp_outcomes/v1",
-  "generated_at_utc": "2026-12-30T07:33:09.099675+00:00",
-  "cache_last_bar": "2026-12-29",
+  "generated_at_utc": "2026-12-31T07:41:42.709930+00:00",
+  "cache_last_bar": "2026-12-30",
   "signal_date_basis": "历史 vcp_US_*.txt 用文件名运行日；2026-11-14 起 最新_US.txt 用价缓存数据日",
-  "total_signals": 6617,
+  "total_signals": 6736,
   "complete": 5105,
-  "pending": 1512,
+  "pending": 1631,
   "rolling_60d": {
     "label": "rolling_60d",
-    "n": 805,
-    "avg_r20": -3.04,
-    "avg_excess20": -1.48,
-    "median_excess20": -1.44,
-    "win_rate_pct": 40.2,
+    "n": 771,
+    "avg_r20": -3.09,
+    "avg_excess20": -1.54,
+    "median_excess20": -1.55,
+    "win_rate_pct": 39.8,
     "breakout_hit_pct": 72.0,
-    "stop_hit_pct": 42.7
+    "stop_hit_pct": 42.5
   },
   "by_score": [
     {
       "label": "VCP分=1",
-      "n": 384,
-      "avg_r20": -3.56,
-      "avg_excess20": -1.65,
+      "n": 361,
+      "avg_r20": -3.6,
+      "avg_excess20": -1.68,
       "median_excess20": -1.22,
-      "win_rate_pct": 43.2,
-      "breakout_hit_pct": 69.3,
-      "stop_hit_pct": 44.0
+      "win_rate_pct": 43.5,
+      "breakout_hit_pct": 69.8,
+      "stop_hit_pct": 43.5
     },
     {
       "label": "VCP分=2",
-      "n": 262,
-      "avg_r20": -2.4,
-      "avg_excess20": -1.12,
-      "median_excess20": -1.41,
-      "win_rate_pct": 37.4,
-      "breakout_hit_pct": 75.2,
-      "stop_hit_pct": 38.5
+      "n": 259,
+      "avg_r20": -2.49,
+      "avg_excess20": -1.21,
+      "median_excess20": -1.46,
+      "win_rate_pct": 36.7,
+      "breakout_hit_pct": 74.9,
+      "stop_hit_pct": 38.6
     },
     {
       "label": "VCP分=3",
-      "n": 159,
-      "avg_r20": -2.85,
-      "avg_excess20": -1.68,
-      "median_excess20": -2.66,
-      "win_rate_pct": 37.7,
-      "breakout_hit_pct": 73.6,
-      "stop_hit_pct": 46.5
+      "n": 151,
+      "avg_r20": -2.91,
+      "avg_excess20": -1.76,
+      "median_excess20": -2.67,
+      "win_rate_pct": 36.4,
+      "breakout_hit_pct": 72.2,
+      "stop_hit_pct": 47.0
     }
   ],
   "by_rs": [
     {
       "label": "RS<30",
-      "n": 302,
-      "avg_r20": -3.03,
-      "avg_excess20": -1.3,
+      "n": 288,
+      "avg_r20": -2.97,
+      "avg_excess20": -1.24,
       "median_excess20": -1.23,
       "win_rate_pct": 42.7,
-      "breakout_hit_pct": 66.2,
+      "breakout_hit_pct": 65.3,
       "stop_hit_pct": 43.4
     },
     {
       "label": "RS 30-49",
-      "n": 147,
-      "avg_r20": -3.28,
-      "avg_excess20": -1.67,
-      "median_excess20": -1.42,
-      "win_rate_pct": 38.1,
-      "breakout_hit_pct": 77.6,
-      "stop_hit_pct": 40.1
+      "n": 142,
+      "avg_r20": -3.42,
+      "avg_excess20": -1.82,
+      "median_excess20": -1.43,
+      "win_rate_pct": 36.6,
+      "breakout_hit_pct": 77.5,
+      "stop_hit_pct": 40.8
     },
     {
       "label": "RS 50-69",
-      "n": 157,
-      "avg_r20": -4.19,
-      "avg_excess20": -2.41,
+      "n": 151,
+      "avg_r20": -4.17,
+      "avg_excess20": -2.39,
       "median_excess20": -1.83,
       "win_rate_pct": 32.5,
-      "breakout_hit_pct": 66.9,
-      "stop_hit_pct": 42.7
+      "breakout_hit_pct": 67.5,
+      "stop_hit_pct": 41.7
     },
     {
       "label": "RS>=70",
-      "n": 199,
-      "avg_r20": -1.99,
-      "avg_excess20": -0.89,
-      "median_excess20": -0.93,
-      "win_rate_pct": 44.2,
-      "breakout_hit_pct": 80.9,
-      "stop_hit_pct": 43.7
+      "n": 190,
+      "avg_r20": -2.19,
+      "avg_excess20": -1.11,
+      "median_excess20": -1.1,
+      "win_rate_pct": 43.7,
+      "breakout_hit_pct": 81.6,
+      "stop_hit_pct": 43.2
     }
   ],
   "weeks_without_excess": 2,
   "verdict": "仅观察",
-  "verdict_reason": "滚动 60 日平均超额为负（-1.48%）",
-  "one_liner": "VCP 池近 60 日 n=805，20 日超额 -1.48%，胜率 40.2% → 仅观察",
+  "verdict_reason": "滚动 60 日平均超额为负（-1.54%）",
+  "one_liner": "VCP 池近 60 日 n=771，20 日超额 -1.54%，胜率 39.8% → 仅观察",
   "caveats": "窗口重叠、未计交易成本、单一区间样本；为诊断性核算，不构成投资建议"
 }
