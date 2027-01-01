@@ -1,98 +1,98 @@
 {
   "schema": "vcp_outcomes/v1",
-  "generated_at_utc": "2026-12-31T07:41:42.709930+00:00",
-  "cache_last_bar": "2026-12-30",
+  "generated_at_utc": "2027-01-01T07:49:06.424860+00:00",
+  "cache_last_bar": "2026-12-31",
   "signal_date_basis": "历史 vcp_US_*.txt 用文件名运行日；2026-11-14 起 最新_US.txt 用价缓存数据日",
-  "total_signals": 6736,
-  "complete": 5105,
-  "pending": 1631,
+  "total_signals": 6842,
+  "complete": 5246,
+  "pending": 1596,
   "rolling_60d": {
     "label": "rolling_60d",
-    "n": 771,
-    "avg_r20": -3.09,
-    "avg_excess20": -1.54,
-    "median_excess20": -1.55,
-    "win_rate_pct": 39.8,
-    "breakout_hit_pct": 72.0,
-    "stop_hit_pct": 42.5
+    "n": 912,
+    "avg_r20": -3.21,
+    "avg_excess20": -1.57,
+    "median_excess20": -1.56,
+    "win_rate_pct": 39.4,
+    "breakout_hit_pct": 70.7,
+    "stop_hit_pct": 43.0
   },
   "by_score": [
     {
       "label": "VCP分=1",
-      "n": 361,
-      "avg_r20": -3.6,
-      "avg_excess20": -1.68,
-      "median_excess20": -1.22,
-      "win_rate_pct": 43.5,
-      "breakout_hit_pct": 69.8,
-      "stop_hit_pct": 43.5
+      "n": 422,
+      "avg_r20": -3.76,
+      "avg_excess20": -1.81,
+      "median_excess20": -1.44,
+      "win_rate_pct": 41.7,
+      "breakout_hit_pct": 69.9,
+      "stop_hit_pct": 44.1
     },
     {
       "label": "VCP分=2",
-      "n": 259,
-      "avg_r20": -2.49,
-      "avg_excess20": -1.21,
-      "median_excess20": -1.46,
-      "win_rate_pct": 36.7,
-      "breakout_hit_pct": 74.9,
-      "stop_hit_pct": 38.6
+      "n": 306,
+      "avg_r20": -2.6,
+      "avg_excess20": -1.2,
+      "median_excess20": -1.4,
+      "win_rate_pct": 37.3,
+      "breakout_hit_pct": 71.9,
+      "stop_hit_pct": 39.9
     },
     {
       "label": "VCP分=3",
-      "n": 151,
-      "avg_r20": -2.91,
-      "avg_excess20": -1.76,
-      "median_excess20": -2.67,
-      "win_rate_pct": 36.4,
-      "breakout_hit_pct": 72.2,
-      "stop_hit_pct": 47.0
+      "n": 184,
+      "avg_r20": -2.97,
+      "avg_excess20": -1.66,
+      "median_excess20": -2.19,
+      "win_rate_pct": 37.5,
+      "breakout_hit_pct": 70.7,
+      "stop_hit_pct": 45.7
     }
   ],
   "by_rs": [
     {
       "label": "RS<30",
-      "n": 288,
-      "avg_r20": -2.97,
-      "avg_excess20": -1.24,
-      "median_excess20": -1.23,
-      "win_rate_pct": 42.7,
-      "breakout_hit_pct": 65.3,
-      "stop_hit_pct": 43.4
+      "n": 331,
+      "avg_r20": -2.95,
+      "avg_excess20": -1.18,
+      "median_excess20": -1.32,
+      "win_rate_pct": 41.7,
+      "breakout_hit_pct": 64.4,
+      "stop_hit_pct": 43.2
     },
     {
       "label": "RS 30-49",
-      "n": 142,
+      "n": 174,
       "avg_r20": -3.42,
-      "avg_excess20": -1.82,
-      "median_excess20": -1.43,
-      "win_rate_pct": 36.6,
-      "breakout_hit_pct": 77.5,
-      "stop_hit_pct": 40.8
+      "avg_excess20": -1.73,
+      "median_excess20": -1.4,
+      "win_rate_pct": 37.4,
+      "breakout_hit_pct": 74.7,
+      "stop_hit_pct": 39.7
     },
     {
       "label": "RS 50-69",
-      "n": 151,
-      "avg_r20": -4.17,
-      "avg_excess20": -2.39,
-      "median_excess20": -1.83,
-      "win_rate_pct": 32.5,
-      "breakout_hit_pct": 67.5,
-      "stop_hit_pct": 41.7
+      "n": 183,
+      "avg_r20": -4.24,
+      "avg_excess20": -2.41,
+      "median_excess20": -1.86,
+      "win_rate_pct": 31.7,
+      "breakout_hit_pct": 66.1,
+      "stop_hit_pct": 44.3
     },
     {
       "label": "RS>=70",
-      "n": 190,
-      "avg_r20": -2.19,
-      "avg_excess20": -1.11,
-      "median_excess20": -1.1,
-      "win_rate_pct": 43.7,
-      "breakout_hit_pct": 81.6,
-      "stop_hit_pct": 43.2
+      "n": 224,
+      "avg_r20": -2.58,
+      "avg_excess20": -1.35,
+      "median_excess20": -1.14,
+      "win_rate_pct": 43.8,
+      "breakout_hit_pct": 80.8,
+      "stop_hit_pct": 44.2
     }
   ],
-  "weeks_without_excess": 2,
+  "weeks_without_excess": 3,
   "verdict": "仅观察",
-  "verdict_reason": "滚动 60 日平均超额为负（-1.54%）",
-  "one_liner": "VCP 池近 60 日 n=771，20 日超额 -1.54%，胜率 39.8% → 仅观察",
+  "verdict_reason": "滚动 60 日平均超额为负（-1.57%）",
+  "one_liner": "VCP 池近 60 日 n=912，20 日超额 -1.57%，胜率 39.4% → 仅观察",
   "caveats": "窗口重叠、未计交易成本、单一区间样本；为诊断性核算，不构成投资建议"
 }
